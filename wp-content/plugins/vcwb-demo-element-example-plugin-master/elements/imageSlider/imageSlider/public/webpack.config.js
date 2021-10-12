@@ -5,4 +5,4 @@ module.exports = {
   output: {
     filename: '[name].min.js'
   }
-}
+};
